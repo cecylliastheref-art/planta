@@ -1,0 +1,99 @@
+/* a caixa é a referência para posicionar os links */
+.planta {
+  position: relative;
+  width: 600px;
+}
+
+.planta img {
+  display: block;
+}
+ 
+/* aparência dos botões: transparentes, só com borda */
+.comodo {
+  position: absolute;
+  box-sizing: border-box;
+  border: 2px solid blue;
+  color: black;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.25);
+  transition: background-color 0.2s;
+}
+ 
+/* posição e tamanho de cada cômodo proporcional à imagem (600px de largura) */
+.reuniao {
+  left: 15px;
+  top: 9px;
+  width: 215px;
+  height: 162px;
+}
+
+.copa {
+  left: 230px;
+  top: 9px;
+  width: 83px;
+  height: 164px;
+}
+
+.escritorio {
+  left: 15px;
+  top: 171px;
+  width: 298px;
+  height: 163px;
+}
+
+.recepcao {
+  left: 313px;
+  top: 9px;
+  width: 171px;
+  height: 281px;
+}
+
+.banheiro-esq {
+  left: 313px;
+  top: 290px;
+  width: 51px;
+  height: 44px;
+  font-size: 9px;
+}
+
+.lavabo {
+  left: 364px;
+  top: 290px;
+  width: 69px;
+  height: 44px;
+  font-size: 10px;
+}
+
+.banheiro-dir {
+  left: 433px;
+  top: 290px;
+  width: 51px;
+  height: 44px;
+  font-size: 9px;
+}
+
+/* começa escondido */
+.info {
+  display: none;
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  width: 580px;
+  font-family: Arial, sans-serif;
+}
+ 
+/* aparece quando o link do mesmo id é clicado */
+.info:target {
+  display: block;
+}
+
+/* ao passar o mouse, o cômodo ganha cor */
+.comodo:hover {
+  background-color: rgba(255, 255, 0, 0.45);
+}
